@@ -18,7 +18,7 @@
   :root{
     --green:#0B5A24; --leaf:#3FA34A; --ink:#13291A; --paper:#FAFAF7;
     --fridge:#F9A24B; --sun:#F5C33B; --line:rgba(19,41,26,0.08);
-    --muted:rgba(19,41,26,0.72);
+    --muted:rgba(19,41,26,0.72); --acc:#F5C33B; --hink:#13291A; --tint:#FFF5D6;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth;scroll-padding-top:84px}
@@ -203,29 +203,161 @@
     .req p{font-size:14px;line-height:1.4;align-self:start}
   }
 
-  /* ARABIC / RTL */
+  /* HELP PAGE */
+  .help{background:var(--acc);color:var(--hink)}
+  .help .in{max-width:1320px;margin:0 auto;padding:clamp(28px,5vw,64px) clamp(18px,3vw,32px) clamp(44px,8vw,104px)}
+  .help .back{color:var(--hink);margin-bottom:clamp(18px,3vw,32px)} .help .back:hover{color:var(--hink);opacity:.7}
+  .help .eb{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+  .help .eb i{width:32px;height:2px;background:var(--hink)}
+  .help .eb span{font-weight:700;font-size:12.5px;letter-spacing:.32em;text-transform:uppercase}
+  .help h1{font-family:'League Spartan',sans-serif;font-weight:800;font-size:clamp(34px,7vw,104px);line-height:.88;letter-spacing:-.055em;margin:0 0 clamp(28px,5vw,64px);max-width:900px}
+  .help .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(28px,4vw,56px);align-items:start}
+  .help .vis{position:relative;padding-bottom:48px}
+  .help .arch2{height:clamp(380px,48vw,540px);border-radius:999px 999px 26px 26px;overflow:hidden;border:10px solid #fff;background:#fff}
+  .help .arch2 img{width:100%;height:100%;object-fit:cover}
+  .help .cap{position:absolute;left:28px;right:28px;bottom:0;background:#fff;border-radius:20px;padding:24px 26px;box-shadow:0 20px 40px -20px rgba(19,41,26,.45);color:var(--ink)}
+  .help .cap .t{font-family:'League Spartan',sans-serif;font-weight:700;font-size:23px;letter-spacing:-.035em;line-height:1.05;margin-bottom:10px}
+  .help .cap .b{font-size:15px;line-height:1.6;color:rgba(19,41,26,.75)}
+  .help .card{background:#fff;border-radius:28px;padding:clamp(22px,3vw,38px);color:var(--ink)}
+  .help .card h2{font-family:'League Spartan',sans-serif;font-weight:800;font-size:32px;letter-spacing:-.045em;margin:0 0 22px;line-height:1}
+  .help .row{display:flex;gap:14px;align-items:flex-start;padding:14px 18px;border:1.5px solid rgba(19,41,26,.1);border-radius:16px}
+  .help .row.first{padding:16px 18px;background:var(--tint);border:none}
+  .help .row .n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--leaf);color:#fff;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+  .help .row.first .n{background:var(--green)}
+  .help .row div{font-size:16px;line-height:1.5;padding-top:3px}
+  .help .and{font-family:'League Spartan',sans-serif;font-weight:800;font-size:19px;color:var(--leaf);margin:18px 0 4px 4px}
+  .help .atl{font-size:16px;margin:0 0 14px 4px}
+  .help .rows{display:flex;flex-direction:column;gap:10px}
+  .help .imp{font-size:13.5px;line-height:1.55;font-style:italic;color:rgba(19,41,26,.62);margin:22px 0 26px}
+  .help .p{font-size:16px;line-height:1.6;color:rgba(19,41,26,.8);margin:0 0 22px}
+  .help .big{font-family:'League Spartan',sans-serif;font-weight:800;font-size:64px;letter-spacing:-.05em;line-height:1;color:var(--green)}
+  .help .bigl{font-size:15px;font-weight:600;color:var(--muted);margin:4px 0 22px}
+  .help .acts{display:flex;gap:12px;flex-wrap:wrap}
+  .help .go{text-decoration:none;background:var(--green);color:#fff;font-weight:700;font-size:17px;padding:18px 40px;border-radius:999px;display:inline-block;text-align:center}
+  .help .go:hover{background:var(--ink);color:#fff}
+  .help .go.alt{background:#fff;color:var(--green);border:1.5px solid rgba(11,90,36,.3);padding:16.5px 38.5px}
+  .help .go.alt:hover{background:var(--paper);color:var(--green)}
+  @media(max-width:899px){.help .cap{left:14px;right:14px;padding:18px 20px}.help .cap .t{font-size:20px}.help .go{width:100%}}
   html[dir=rtl] body{font-family:'Tajawal','Figtree',sans-serif}
-  html[dir=rtl] h1,html[dir=rtl] h2,html[dir=rtl] h3,html[dir=rtl] .display,html[dir=rtl] .fact b,html[dir=rtl] .day b,html[dir=rtl] .bz-card b,html[dir=rtl] .bz-step b,html[dir=rtl] .bz-cta b,html[dir=rtl] .sc-cm .grid b,html[dir=rtl] .sc-split p.sc-price b,html[dir=rtl] .sc-cm .row .a,html[dir=rtl] .bz-fact big,html[dir=rtl] .mobile-menu a{font-family:'Tajawal','League Spartan',sans-serif;letter-spacing:0}
-  html[dir=rtl] h1,html[dir=rtl] h2,html[dir=rtl] h3{line-height:1.2}
-  html[dir=rtl] .display,html[dir=rtl] .hero h1,html[dir=rtl] .bz-hero h1{line-height:1.12}
-  html[dir=rtl] .eyebrow,html[dir=rtl] .bz-eyebrow,html[dir=rtl] .card .who,html[dir=rtl] .day small,html[dir=rtl] .bz-fact small,html[dir=rtl] .bz-card small,html[dir=rtl] .m-label,html[dir=rtl] .dd-box em,html[dir=rtl] .sc-camp .live{letter-spacing:.04em;text-transform:none}
-  html[dir=rtl] .eyebrow,html[dir=rtl] .bz-eyebrow{font-size:14px}
-  html[dir=rtl] .arch{margin-left:0;margin-right:auto}
-  html[dir=rtl] .arch .tag{left:auto;right:-10px}
-  html[dir=rtl] .bz-arches .bz-arch{margin-left:0;margin-right:6%}
-  html[dir=rtl] .bz-small{right:auto;left:0}
-  html[dir=rtl] .sc-split .sc-btn{text-align:right}
-  @media(max-width:899px){html[dir=rtl] .bz-arches .bz-arch{margin-right:0}}
-  .vcard{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:8px;box-shadow:inset 0 6px 0 var(--c)}
-  .vcard:hover{color:var(--ink);transform:translateY(-2px)}
-  .vcard b{font-family:'League Spartan','Tajawal',sans-serif;font-size:24px;color:var(--green);line-height:1.15}
-  .vcard span{font-size:15px;color:var(--muted)}
-  .hero .arch img{object-position:50% 30%}
-</style>
-</head>
-<body>
+  html[dir=rtl] .display,html[dir=rtl] .help h1,html[dir=rtl] .help h2,html[dir=rtl] .help .cap .t,html[dir=rtl] .help .and{font-family:'Tajawal','League Spartan',sans-serif;letter-spacing:0}
+  html[dir=rtl] .help h1{line-height:1.05}
+  html[dir=rtl] .help .eb span{letter-spacing:.08em}
+  html[dir=rtl] .help .imp{font-style:normal}
+  /* BUSINESSES PAGE (from the Claude Design file) */
+  body{background:#F4EFE4}
+  nav{background:rgba(244,239,228,.86)}
+  .bz{max-width:1320px;margin:0 auto;padding:0 clamp(18px,3vw,32px) clamp(32px,5vw,64px)}
+  .bz-eyebrow{display:flex;align-items:center;gap:12px;margin-bottom:18px;font-weight:700;font-size:12.5px;letter-spacing:.32em;text-transform:uppercase;color:#13291A}
+  .bz-eyebrow::before{content:"";width:32px;height:2px;background:#9BD13B;flex:none}
+  .bz-hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:56px;align-items:stretch;padding-top:clamp(24px,4vw,56px)}
+  .bz-hero .col{display:flex;flex-direction:column;justify-content:center}
+  .bz-hero h1{font-family:'League Spartan',sans-serif;font-weight:800;font-size:clamp(34px,6.6vw,96px);line-height:.88;letter-spacing:-.055em;margin:0 0 clamp(12px,2vw,24px);color:#0B5A24;text-wrap:balance}
+  .bz-hero p.lead{font-size:clamp(15px,1.5vw,19px);line-height:1.55;color:rgba(19,41,26,.78);max-width:520px;margin:0 0 clamp(16px,2.6vw,32px);text-wrap:pretty}
+  .bz-hero p.lead strong{color:#13291A}
+  .bz-ctas{display:flex;gap:10px;flex-wrap:wrap}
+  .bz-btn{text-decoration:none;font-weight:800;font-size:16px;padding:0 28px;height:54px;display:inline-flex;align-items:center;justify-content:center;border-radius:999px;white-space:nowrap}
+  .bz-ctas.bz-mb{display:none}
+  .bz-btn.lime{background:#9BD13B;color:#13291A}.bz-btn.lime:hover{color:#13291A}
+  .bz-btn.line{border:1.5px solid rgba(19,41,26,.2);color:#13291A;font-weight:700;padding:0 24px}
+  .bz-btn.green{background:#0B5A24;color:#fff}.bz-btn.green:hover{color:#fff}
+  .bz-arches{position:relative;height:540px}
+  .bz-arches .bz-arch{height:100%;width:68%;margin-left:6%}
+  .bz-small{position:absolute;right:0;bottom:70px;width:240px;height:210px;border-radius:24px;background:#fff;padding:8px;box-shadow:0 18px 40px rgba(19,41,26,.18)}
+  .bz-small div{width:100%;height:100%;border-radius:16px;overflow:hidden}
+  .bz-small img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+  .bz-arch{height:540px;border-radius:999px 999px 26px 26px;background:#9BD13B;padding:clamp(6px,.8vw,10px)}
+  .bz-arch div{width:100%;height:100%;border-radius:999px 999px 18px 18px;overflow:hidden}
+  .bz-arch img{width:100%;height:100%;object-fit:cover;object-position:35% 40%;filter:saturate(1.18) contrast(1.08) brightness(1.04)}
+  .bz-panel{background:#fff;border-radius:clamp(20px,3vw,28px);padding:clamp(24px,4vw,52px) clamp(18px,4vw,56px);display:flex;flex-direction:column;gap:26px}
+  .bz-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+  .bz h2{font-family:'League Spartan',sans-serif;font-weight:800;font-size:clamp(30px,4.4vw,56px);line-height:.9;letter-spacing:-.05em;margin:0;color:#0B5A24}
+  .bz-head p{font-size:16px;line-height:1.55;color:rgba(19,41,26,.75);margin:0;max-width:400px}
+  .bz-exp{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+  .bz-card{color:#fff;border-radius:22px;padding:20px 18px 18px;display:flex;flex-direction:column;gap:12px;min-height:210px}
+  .bz-card small{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:rgba(19,41,26,.7)}
+  .bz-card div{margin-top:auto;display:flex;flex-direction:column}
+  .bz-card b{font-family:'League Spartan',sans-serif;font-weight:700;font-size:22px;letter-spacing:-.03em;line-height:1.05}
+  .bz-card span{font-size:14px;font-weight:600;line-height:1.45;color:rgba(19,41,26,.75);margin-top:8px}
+  .bz-price{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:20px;border-top:1px solid rgba(19,41,26,.1)}
+  .bz-price .l{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+  .bz-price b{font-family:'League Spartan',sans-serif;font-weight:700;font-size:20px;letter-spacing:-.03em;color:#0B5A24}
+  .bz-price span{font-size:15px;line-height:1.5;color:rgba(19,41,26,.75)}
+  .bz-price a{text-decoration:none;background:#9BD13B;color:#13291A;font-weight:800;font-size:15px;padding:0 20px;height:44px;display:inline-flex;align-items:center;border-radius:999px;white-space:nowrap}
+  .bz-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,24px)}
+  .bz-step{display:flex;gap:16px;align-items:flex-start;padding-top:18px;border-top:2px solid #0B5A24}
+  .bz-step i{font-style:normal;font-family:'League Spartan',sans-serif;font-weight:800;font-size:44px;line-height:.85;letter-spacing:-.05em;color:#3FA34A}
+  .bz-step b{display:block;font-family:'League Spartan',sans-serif;font-weight:700;font-size:22px;letter-spacing:-.03em;line-height:1.1;color:#0B5A24}
+  .bz-step span{display:block;font-size:15px;line-height:1.5;color:rgba(19,41,26,.75);margin-top:6px}
+  .bz-tfg{background:#0B5A24;color:#fff;border-radius:clamp(20px,3vw,28px);padding:clamp(24px,4vw,52px) clamp(18px,4vw,56px);display:grid;grid-template-columns:300px minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+  .bz-tfg img{width:100%;max-width:300px;height:auto;display:block}
+  .bz-tfg .body{display:flex;flex-direction:column;gap:18px}
+  .bz-tfg .bz-eyebrow{color:#fff;margin-bottom:0}
+  .bz-tfg h2{color:#fff}
+  .bz-tfg p{font-size:clamp(15px,1.4vw,17px);line-height:1.55;color:rgba(255,255,255,.85);margin:0;max-width:560px;text-wrap:pretty}
+  .bz-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:4px}
+  .bz-fact{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:16px 18px}
+  .bz-fact big{display:block;font-family:'League Spartan',sans-serif;font-weight:800;font-size:34px;line-height:1;letter-spacing:-.05em;color:#9BD13B}
+  .bz-fact small{display:block;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+  .bz-fact em{display:block;font-style:normal;font-size:14px;font-weight:600;line-height:1.4;margin-top:6px}
+  .bz-fact strong{display:block;font-size:15px;font-weight:700;line-height:1.35;margin-top:6px}
+  .bz-fact .cr{font-family:'League Spartan',sans-serif;font-weight:700;font-size:22px;letter-spacing:-.02em;margin-top:6px}
+  .bz-part{background:#fff;border-radius:clamp(20px,3vw,28px);padding:clamp(24px,4vw,52px) clamp(18px,4vw,56px);display:grid;grid-template-columns:340px minmax(0,1fr);gap:clamp(20px,4vw,56px)}
+  .bz-part .t{display:flex;flex-direction:column;gap:18px}
+  .bz-part .t .bz-eyebrow{margin-bottom:0}
+  .bz-part h2{font-size:clamp(30px,4.4vw,48px);line-height:.92}
+  .bz-part p{margin:0;font-size:16px;line-height:1.55;color:rgba(19,41,26,.75)}
+  .bz-logos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:20px 28px}
+  .bz-logos div{width:130px;height:72px;display:flex;align-items:center;justify-content:center}
+  .bz-logos img{max-width:100%;max-height:100%;object-fit:contain}
+  .bz-logos img.udc{max-height:42px}
+  .bz-logos img.uv{max-height:62px}
+  .bz-cta{background:#F5C33B;border-radius:clamp(20px,3vw,28px);padding:clamp(24px,3.4vw,44px) clamp(18px,4vw,56px);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+  .bz-cta b{display:block;font-family:'League Spartan',sans-serif;font-weight:800;font-size:clamp(26px,3.4vw,42px);letter-spacing:-.045em;line-height:.95;color:#13291A}
+  .bz-cta span{display:block;font-size:16px;line-height:1.5;color:rgba(19,41,26,.8);margin-top:8px}
+  @media(max-width:899px){
+    .bz-hero{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:14px}
+    .bz-arch{height:320px}
+    .bz-arches{height:auto}
+    .bz-arches .bz-arch{width:100%}
+    .bz-small{display:none}
+    .bz-ctas.bz-dk{display:none}
+    .bz-ctas.bz-mb{display:flex;grid-column:1 / -1;gap:10px}
+    .bz-ctas.bz-mb .bz-btn{flex:1 1 0;min-width:0;height:52px;font-size:15px;padding:0 12px;text-align:center}
+    .bz-hero .col{justify-content:flex-start}
+    .bz-exp{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+    .bz-card{min-height:150px;padding:12px 10px 12px;border-radius:16px;gap:8px}
+    .bz-card small{font-size:9.5px;letter-spacing:.08em;height:2.7em;overflow:hidden}
+    .bz-card div{margin-top:0;gap:0}
+    .bz-card b{font-size:15px;line-height:1.1}
+    .bz-card span{font-size:11.5px;line-height:1.35;margin-top:5px}
+    .bz-steps{grid-template-columns:1fr}
+    .bz-tfg{grid-template-columns:1fr}
+    .bz-tfg img{max-width:120px}
+    .bz-facts{grid-template-columns:1fr}
+    .bz-part{grid-template-columns:1fr}
+    .bz-logos{gap:12px 10px}
+    .bz-logos div{width:23%;height:48px}
+  }
 
-<nav>
+  .bz-arches .bz-arch{margin-left:0;margin-right:6%}
+  .bz-small{right:auto;left:0}
+
+  html[dir=rtl] .bz-hero h1,html[dir=rtl] .bz h2,html[dir=rtl] .bz-card b,html[dir=rtl] .bz-price b,html[dir=rtl] .bz-step b,html[dir=rtl] .bz-step i,html[dir=rtl] .bz-cta b,html[dir=rtl] .bz-fact big{font-family:'Tajawal','League Spartan',sans-serif;letter-spacing:0}
+  html[dir=rtl] .bz-hero h1{line-height:1.12}
+  html[dir=rtl] .bz h2{line-height:1.2}
+  html[dir=rtl] .bz-part h2{line-height:1.25}
+  html[dir=rtl] .bz-cta b{line-height:1.2}
+  html[dir=rtl] .bz-card b{line-height:1.2}
+  html[dir=rtl] .bz-eyebrow,html[dir=rtl] .bz-card small,html[dir=rtl] .bz-fact small{letter-spacing:.06em;text-transform:none}
+  html[dir=rtl] .bz-eyebrow{font-size:14px}
+  html[dir=rtl] .bz-fact big{font-size:38px}
+  .vol .bz-exp{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .vol a.bz-card{text-decoration:none;color:#fff;min-height:170px}
+  .vol a.bz-card:hover{color:#fff;transform:translateY(-2px)}
+  .vol .bz-card span{color:#13291A}
+  .vol .bz-arch img{object-position:50% 30%;filter:none}
+  @media(max-width:899px){.vol .bz-exp{grid-template-columns:repeat(2,minmax(0,1fr))}.vol a.bz-card{min-height:0;padding:16px 14px}.vol .bz-arches .bz-arch{margin:0}.vol .bz-card b{font-size:18px}.vol .bz-card span{font-size:13px}}
+</style><nav>
   <div class="nav-in">
     <a href="index-ar.html"><img src="img/logo.png" alt="Feed a Friend"></a>
     <div class="links">
@@ -254,57 +386,40 @@
   </div>
   </nav>
 
-<!-- HERO -->
-<header class="wrap hero">
-  <div class="m-top">
-    <a class="back" href="index-ar.html">→ الرئيسية</a>
-    <div class="eyebrow">تطوّع</div>
-  </div>
+<main class="vol">
+<section class="bz bz-hero">
   <div class="col">
-    <a class="back" href="index-ar.html">→ الرئيسية</a>
-    <div class="eyebrow">تطوّع</div>
-    <h1 class="display">انضم إلى مجتمع المتطوعين.</h1>
-    <p class="lead">امنح جيرانك بضع ساعات.<span class="more"> سجّل في Connect، واختر فعالية من أي مشروع، وتعال وساعد.</span></p>
-    <div class="ctas d-ctas">
-      <a class="btn orange" href="https://connect.feedafriend.org/volunteer.html" target="_blank">سجّل في Connect <span>←</span></a>
-      <a class="btn line" href="#how">كيف تبدأ</a>
-    </div>
+    <div class="bz-eyebrow">تطوّع</div>
+    <h1>انضم إلى مجتمع المتطوعين</h1>
+    <p class="lead">امنح جيرانك بضع ساعات. سجّل في Connect، واختر فعالية من أي مشروع، وتعال وساعد.</p>
+    <div class="bz-ctas bz-dk"><a class="bz-btn lime" href="https://connect.feedafriend.org/volunteer.html" target="_blank">سجّل في Connect</a><a class="bz-btn line" href="#help">أين يمكنك المساعدة</a></div>
   </div>
-  <div class="arch">
-    <div class="frame"><div><img src="img/volunteer-hero.jpg" alt="متطوعة من فيد أ فريند تشير إلى كلمة متطوع على قميصها بجانب صديقة ترفع إبهامها"></div></div>
+  <div class="bz-arches">
+    <div class="bz-arch"><div><img src="img/volunteer-hero.jpg" alt="متطوعة من فيد أ فريند تشير إلى كلمة متطوع على قميصها بجانب صديقة ترفع إبهامها"></div></div>
+    <div class="bz-small"><div><img src="img/books-for-good-2.jpg" alt="متطوعون في معرض كتب فيد أ فريند"></div></div>
   </div>
-  <div class="m-ctas">
-    <a class="btn orange" href="https://connect.feedafriend.org/volunteer.html" target="_blank">سجّل في Connect <span>←</span></a>
-  </div>
-</header>
+  <div class="bz-ctas bz-mb"><a class="bz-btn lime" href="https://connect.feedafriend.org/volunteer.html" target="_blank">سجّل في Connect</a><a class="bz-btn line" href="#help">أين يمكنك المساعدة</a></div>
+</section>
 
-<section id="how" class="band" style="background:#fff">
-  <div class="wrap pad">
-    <div class="eyebrow">كيف تبدأ</div>
-    <h2 class="display">ثلاث خطوات للبدء.</h2>
-    <div class="reqs" style="margin-top:28px"><div class="req"><div class="ic"><b>١</b></div><h3>سجّل في Connect</h3><p>أنشئ حسابك التطوعي.</p></div><div class="req"><div class="ic"><b>٢</b></div><h3>اختر فعالية</h3><p>من أي مشروع.</p></div><div class="req"><div class="ic"><b>٣</b></div><h3>احضر</h3><p>ساعد وتعرّف على أصدقاء.</p></div></div>
+<section class="bz" id="help">
+  <div class="bz-panel">
+    <div><div class="bz-eyebrow">أين يمكنك المساعدة</div><h2>اختر ما يناسبك</h2></div>
+    <div class="bz-exp"><a class="bz-card" style="background:#E0AC1F" href="project-ar.html?p=food-boxes"><div><b>صناديق الطعام ←</b><span>ادعم العائلات بصناديق الطعام.</span></div></a><a class="bz-card" style="background:#AE43DB" href="project-ar.html?p=welcome-baby"><div><b>أهلاً بالمولود ←</b><span>ساعد العائلات التي تستعد لمولود جديد.</span></div></a><a class="bz-card" style="background:#E88A2E" href="/fridges-ar"><div><b>الثلاجات المجتمعية ←</b><span>انضم إلى المناوبة لإبقاء الثلاجات نظيفة ومرتبة.</span></div></a><a class="bz-card" style="background:#3B9F9C" href="project-ar.html?p=little-learners"><div><b>المتعلمون الصغار ←</b><span>ساعد الأطفال على الالتحاق بالتعليم المبكر.</span></div></a><a class="bz-card" style="background:#5B97D1" href="project-ar.html?p=books-for-good"><div><b>كتب من أجل الخير ←</b><span>انضم إلى الفريق وراء معارض الكتب ونقاط التسليم.</span></div></a><a class="bz-card" style="background:#E48FE6" href="project-ar.html?p=giving-garden"><div><b>حديقة العطاء ←</b><span>ازرع محاصيل طازجة مع المتطوعين.</span></div></a></div>
   </div>
 </section>
 
-<section>
-  <div class="wrap pad">
-    <div class="eyebrow">أين يمكنك المساعدة</div>
-    <h2 class="display">اختر ما يناسبك.</h2>
-    <div class="reqs" style="margin-top:28px"><a class="vcard" style="--c:#F5C33B" href="project-ar.html?p=food-boxes"><b>صناديق الطعام</b><span>ادعم العائلات بصناديق الطعام.</span></a><a class="vcard" style="--c:#C45CF0" href="project-ar.html?p=welcome-baby"><b>أهلاً بالمولود</b><span>ساعد العائلات التي تستعد لمولود جديد.</span></a><a class="vcard" style="--c:#F9A24B" href="/fridges-ar"><b>الثلاجات المجتمعية</b><span>انضم إلى المناوبة لإبقاء الثلاجات نظيفة ومرتبة.</span></a><a class="vcard" style="--c:#4FB3B0" href="project-ar.html?p=little-learners"><b>المتعلمون الصغار</b><span>ساعد الأطفال على الالتحاق بالتعليم المبكر.</span></a><a class="vcard" style="--c:#7FB3E6" href="project-ar.html?p=books-for-good"><b>كتب من أجل الخير</b><span>انضم إلى الفريق وراء معارض الكتب ونقاط التسليم.</span></a><a class="vcard" style="--c:#F7AEF8" href="project-ar.html?p=giving-garden"><b>حديقة العطاء</b><span>ازرع محاصيل طازجة مع المتطوعين.</span></a></div>
-  </div>
+<section class="bz">
+  <div class="bz-eyebrow">كيف تبدأ</div>
+  <div class="bz-steps"><div class="bz-step"><i>١</i><div><b>سجّل في Connect</b><span>أنشئ حسابك التطوعي.</span></div></div><div class="bz-step"><i>٢</i><div><b>اختر فعالية</b><span>من أي مشروع.</span></div></div><div class="bz-step"><i>٣</i><div><b>احضر</b><span>ساعد وتعرّف على أصدقاء.</span></div></div></div>
 </section>
 
-<section class="cta-band">
-  <div class="wrap pad">
-    <div class="cta-grid">
-      <div>
-        <h2 class="display" style="margin-bottom:14px">مستعد للانضمام؟</h2>
-        <p>التسجيل عبر Connect، بوابة المتطوعين لدينا. مسجّل من قبل؟ سجّل الدخول لرؤية الفعاليات.</p>
-      </div>
-      <div class="ctas"><a class="btn orange" href="https://connect.feedafriend.org/volunteer.html" target="_blank">سجّل في Connect <span>←</span></a></div>
-    </div>
+<section class="bz" style="padding-bottom:clamp(40px,6vw,80px)">
+  <div class="bz-cta">
+    <div><b>مستعد للانضمام؟</b><span>التسجيل عبر Connect، بوابة المتطوعين لدينا. مسجّل من قبل؟ سجّل الدخول لرؤية الفعاليات.</span></div>
+    <a class="bz-btn green" href="https://connect.feedafriend.org/volunteer.html" target="_blank">سجّل في Connect ←</a>
   </div>
 </section>
+</main>
 
 <footer>
   <div class="foot">

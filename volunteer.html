@@ -202,16 +202,109 @@
     .req h3{font-size:19px;align-self:end}
     .req p{font-size:14px;line-height:1.4;align-self:start}
   }
-  .vcard{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:8px;box-shadow:inset 0 6px 0 var(--c)}
-  .vcard:hover{color:var(--ink);transform:translateY(-2px)}
-  .vcard b{font-family:'League Spartan','Tajawal',sans-serif;font-size:24px;color:var(--green);line-height:1.15}
-  .vcard span{font-size:15px;color:var(--muted)}
-  .hero .arch img{object-position:50% 30%}
-</style>
-</head>
-<body>
 
-<nav>
+  /* BUSINESSES PAGE (from the Claude Design file) */
+  body{background:#F4EFE4}
+  nav{background:rgba(244,239,228,.86)}
+  .bz{max-width:1320px;margin:0 auto;padding:0 clamp(18px,3vw,32px) clamp(32px,5vw,64px)}
+  .bz-eyebrow{display:flex;align-items:center;gap:12px;margin-bottom:18px;font-weight:700;font-size:12.5px;letter-spacing:.32em;text-transform:uppercase;color:#13291A}
+  .bz-eyebrow::before{content:"";width:32px;height:2px;background:#9BD13B;flex:none}
+  .bz-hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:56px;align-items:stretch;padding-top:clamp(24px,4vw,56px)}
+  .bz-hero .col{display:flex;flex-direction:column;justify-content:center}
+  .bz-hero h1{font-family:'League Spartan',sans-serif;font-weight:800;font-size:clamp(34px,6.6vw,96px);line-height:.88;letter-spacing:-.055em;margin:0 0 clamp(12px,2vw,24px);color:#0B5A24;text-wrap:balance}
+  .bz-hero p.lead{font-size:clamp(15px,1.5vw,19px);line-height:1.55;color:rgba(19,41,26,.78);max-width:520px;margin:0 0 clamp(16px,2.6vw,32px);text-wrap:pretty}
+  .bz-hero p.lead strong{color:#13291A}
+  .bz-ctas{display:flex;gap:10px;flex-wrap:wrap}
+  .bz-btn{text-decoration:none;font-weight:800;font-size:16px;padding:0 28px;height:54px;display:inline-flex;align-items:center;justify-content:center;border-radius:999px;white-space:nowrap}
+  .bz-ctas.bz-mb{display:none}
+  .bz-btn.lime{background:#9BD13B;color:#13291A}.bz-btn.lime:hover{color:#13291A}
+  .bz-btn.line{border:1.5px solid rgba(19,41,26,.2);color:#13291A;font-weight:700;padding:0 24px}
+  .bz-btn.green{background:#0B5A24;color:#fff}.bz-btn.green:hover{color:#fff}
+  .bz-arches{position:relative;height:540px}
+  .bz-arches .bz-arch{height:100%;width:68%;margin-left:6%}
+  .bz-small{position:absolute;right:0;bottom:70px;width:240px;height:210px;border-radius:24px;background:#fff;padding:8px;box-shadow:0 18px 40px rgba(19,41,26,.18)}
+  .bz-small div{width:100%;height:100%;border-radius:16px;overflow:hidden}
+  .bz-small img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+  .bz-arch{height:540px;border-radius:999px 999px 26px 26px;background:#9BD13B;padding:clamp(6px,.8vw,10px)}
+  .bz-arch div{width:100%;height:100%;border-radius:999px 999px 18px 18px;overflow:hidden}
+  .bz-arch img{width:100%;height:100%;object-fit:cover;object-position:35% 40%;filter:saturate(1.18) contrast(1.08) brightness(1.04)}
+  .bz-panel{background:#fff;border-radius:clamp(20px,3vw,28px);padding:clamp(24px,4vw,52px) clamp(18px,4vw,56px);display:flex;flex-direction:column;gap:26px}
+  .bz-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+  .bz h2{font-family:'League Spartan',sans-serif;font-weight:800;font-size:clamp(30px,4.4vw,56px);line-height:.9;letter-spacing:-.05em;margin:0;color:#0B5A24}
+  .bz-head p{font-size:16px;line-height:1.55;color:rgba(19,41,26,.75);margin:0;max-width:400px}
+  .bz-exp{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+  .bz-card{color:#fff;border-radius:22px;padding:20px 18px 18px;display:flex;flex-direction:column;gap:12px;min-height:210px}
+  .bz-card small{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:rgba(19,41,26,.7)}
+  .bz-card div{margin-top:auto;display:flex;flex-direction:column}
+  .bz-card b{font-family:'League Spartan',sans-serif;font-weight:700;font-size:22px;letter-spacing:-.03em;line-height:1.05}
+  .bz-card span{font-size:14px;font-weight:600;line-height:1.45;color:rgba(19,41,26,.75);margin-top:8px}
+  .bz-price{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:20px;border-top:1px solid rgba(19,41,26,.1)}
+  .bz-price .l{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+  .bz-price b{font-family:'League Spartan',sans-serif;font-weight:700;font-size:20px;letter-spacing:-.03em;color:#0B5A24}
+  .bz-price span{font-size:15px;line-height:1.5;color:rgba(19,41,26,.75)}
+  .bz-price a{text-decoration:none;background:#9BD13B;color:#13291A;font-weight:800;font-size:15px;padding:0 20px;height:44px;display:inline-flex;align-items:center;border-radius:999px;white-space:nowrap}
+  .bz-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,24px)}
+  .bz-step{display:flex;gap:16px;align-items:flex-start;padding-top:18px;border-top:2px solid #0B5A24}
+  .bz-step i{font-style:normal;font-family:'League Spartan',sans-serif;font-weight:800;font-size:44px;line-height:.85;letter-spacing:-.05em;color:#3FA34A}
+  .bz-step b{display:block;font-family:'League Spartan',sans-serif;font-weight:700;font-size:22px;letter-spacing:-.03em;line-height:1.1;color:#0B5A24}
+  .bz-step span{display:block;font-size:15px;line-height:1.5;color:rgba(19,41,26,.75);margin-top:6px}
+  .bz-tfg{background:#0B5A24;color:#fff;border-radius:clamp(20px,3vw,28px);padding:clamp(24px,4vw,52px) clamp(18px,4vw,56px);display:grid;grid-template-columns:300px minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+  .bz-tfg img{width:100%;max-width:300px;height:auto;display:block}
+  .bz-tfg .body{display:flex;flex-direction:column;gap:18px}
+  .bz-tfg .bz-eyebrow{color:#fff;margin-bottom:0}
+  .bz-tfg h2{color:#fff}
+  .bz-tfg p{font-size:clamp(15px,1.4vw,17px);line-height:1.55;color:rgba(255,255,255,.85);margin:0;max-width:560px;text-wrap:pretty}
+  .bz-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:4px}
+  .bz-fact{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:16px 18px}
+  .bz-fact big{display:block;font-family:'League Spartan',sans-serif;font-weight:800;font-size:34px;line-height:1;letter-spacing:-.05em;color:#9BD13B}
+  .bz-fact small{display:block;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+  .bz-fact em{display:block;font-style:normal;font-size:14px;font-weight:600;line-height:1.4;margin-top:6px}
+  .bz-fact strong{display:block;font-size:15px;font-weight:700;line-height:1.35;margin-top:6px}
+  .bz-fact .cr{font-family:'League Spartan',sans-serif;font-weight:700;font-size:22px;letter-spacing:-.02em;margin-top:6px}
+  .bz-part{background:#fff;border-radius:clamp(20px,3vw,28px);padding:clamp(24px,4vw,52px) clamp(18px,4vw,56px);display:grid;grid-template-columns:340px minmax(0,1fr);gap:clamp(20px,4vw,56px)}
+  .bz-part .t{display:flex;flex-direction:column;gap:18px}
+  .bz-part .t .bz-eyebrow{margin-bottom:0}
+  .bz-part h2{font-size:clamp(30px,4.4vw,48px);line-height:.92}
+  .bz-part p{margin:0;font-size:16px;line-height:1.55;color:rgba(19,41,26,.75)}
+  .bz-logos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:20px 28px}
+  .bz-logos div{width:130px;height:72px;display:flex;align-items:center;justify-content:center}
+  .bz-logos img{max-width:100%;max-height:100%;object-fit:contain}
+  .bz-logos img.udc{max-height:42px}
+  .bz-logos img.uv{max-height:62px}
+  .bz-cta{background:#F5C33B;border-radius:clamp(20px,3vw,28px);padding:clamp(24px,3.4vw,44px) clamp(18px,4vw,56px);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+  .bz-cta b{display:block;font-family:'League Spartan',sans-serif;font-weight:800;font-size:clamp(26px,3.4vw,42px);letter-spacing:-.045em;line-height:.95;color:#13291A}
+  .bz-cta span{display:block;font-size:16px;line-height:1.5;color:rgba(19,41,26,.8);margin-top:8px}
+  @media(max-width:899px){
+    .bz-hero{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:14px}
+    .bz-arch{height:320px}
+    .bz-arches{height:auto}
+    .bz-arches .bz-arch{width:100%}
+    .bz-small{display:none}
+    .bz-ctas.bz-dk{display:none}
+    .bz-ctas.bz-mb{display:flex;grid-column:1 / -1;gap:10px}
+    .bz-ctas.bz-mb .bz-btn{flex:1 1 0;min-width:0;height:52px;font-size:15px;padding:0 12px;text-align:center}
+    .bz-hero .col{justify-content:flex-start}
+    .bz-exp{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+    .bz-card{min-height:150px;padding:12px 10px 12px;border-radius:16px;gap:8px}
+    .bz-card small{font-size:9.5px;letter-spacing:.08em;height:2.7em;overflow:hidden}
+    .bz-card div{margin-top:0;gap:0}
+    .bz-card b{font-size:15px;line-height:1.1}
+    .bz-card span{font-size:11.5px;line-height:1.35;margin-top:5px}
+    .bz-steps{grid-template-columns:1fr}
+    .bz-tfg{grid-template-columns:1fr}
+    .bz-tfg img{max-width:120px}
+    .bz-facts{grid-template-columns:1fr}
+    .bz-part{grid-template-columns:1fr}
+    .bz-logos{gap:12px 10px}
+    .bz-logos div{width:23%;height:48px}
+  }
+  .vol .bz-exp{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .vol a.bz-card{text-decoration:none;color:#fff;min-height:170px}
+  .vol a.bz-card:hover{color:#fff;transform:translateY(-2px)}
+  .vol .bz-card span{color:#13291A}
+  .vol .bz-arch img{object-position:50% 30%;filter:none}
+  @media(max-width:899px){.vol .bz-exp{grid-template-columns:repeat(2,minmax(0,1fr))}.vol a.bz-card{min-height:0;padding:16px 14px}.vol .bz-arches .bz-arch{margin:0}.vol .bz-card b{font-size:18px}.vol .bz-card span{font-size:13px}}
+</style><nav>
   <div class="nav-in">
     <a href="index.html"><img src="img/logo.png" alt="Feed a Friend"></a>
     <div class="links">
@@ -240,57 +333,40 @@
   </div>
   </nav>
 
-<!-- HERO -->
-<header class="wrap hero">
-  <div class="m-top">
-    <a class="back" href="index.html">← Home</a>
-    <div class="eyebrow">Volunteer</div>
-  </div>
+<main class="vol">
+<section class="bz bz-hero">
   <div class="col">
-    <a class="back" href="index.html">← Home</a>
-    <div class="eyebrow">Volunteer</div>
-    <h1 class="display">Join the volunteer community.</h1>
-    <p class="lead">Give a few hours to your neighbours.<span class="more"> Register on Connect, pick an event from any project, and come and help.</span></p>
-    <div class="ctas d-ctas">
-      <a class="btn orange" href="https://connect.feedafriend.org/volunteer.html" target="_blank">Register on Connect <span>→</span></a>
-      <a class="btn line" href="#how">See how it works</a>
-    </div>
+    <div class="bz-eyebrow">Volunteer</div>
+    <h1>Join the volunteer community</h1>
+    <p class="lead">Give a few hours to your neighbours. Register on Connect, pick an event from any project, and come and help.</p>
+    <div class="bz-ctas bz-dk"><a class="bz-btn lime" href="https://connect.feedafriend.org/volunteer.html" target="_blank">Register on Connect</a><a class="bz-btn line" href="#help">See where you can help</a></div>
   </div>
-  <div class="arch">
-    <div class="frame"><div><img src="img/volunteer-hero.jpg" alt="A Feed a Friend volunteer pointing to the word Volunteer on her T-shirt, beside a friend giving a thumbs up"></div></div>
+  <div class="bz-arches">
+    <div class="bz-arch"><div><img src="img/volunteer-hero.jpg" alt="A Feed a Friend volunteer pointing to the word Volunteer on her T-shirt, beside a friend giving a thumbs up"></div></div>
+    <div class="bz-small"><div><img src="img/books-for-good-2.jpg" alt="Volunteers at a Feed a Friend book sale"></div></div>
   </div>
-  <div class="m-ctas">
-    <a class="btn orange" href="https://connect.feedafriend.org/volunteer.html" target="_blank">Register on Connect <span>→</span></a>
-  </div>
-</header>
+  <div class="bz-ctas bz-mb"><a class="bz-btn lime" href="https://connect.feedafriend.org/volunteer.html" target="_blank">Register on Connect</a><a class="bz-btn line" href="#help">See where you can help</a></div>
+</section>
 
-<section id="how" class="band" style="background:#fff">
-  <div class="wrap pad">
-    <div class="eyebrow">How it works</div>
-    <h2 class="display">Three steps to start.</h2>
-    <div class="reqs" style="margin-top:28px"><div class="req"><div class="ic"><b>1</b></div><h3>Register on Connect</h3><p>Create your volunteer account.</p></div><div class="req"><div class="ic"><b>2</b></div><h3>Choose an event</h3><p>Pick one from any project.</p></div><div class="req"><div class="ic"><b>3</b></div><h3>Show up</h3><p>Help out and meet friends.</p></div></div>
+<section class="bz" id="help">
+  <div class="bz-panel">
+    <div><div class="bz-eyebrow">Where you can help</div><h2>Pick what suits you</h2></div>
+    <div class="bz-exp"><a class="bz-card" style="background:#E0AC1F" href="project.html?p=food-boxes"><div><b>Food Boxes →</b><span>Support families with food boxes.</span></div></a><a class="bz-card" style="background:#AE43DB" href="project.html?p=welcome-baby"><div><b>Welcome Baby →</b><span>Help families preparing for a new baby.</span></div></a><a class="bz-card" style="background:#E88A2E" href="/fridges"><div><b>Community Fridges →</b><span>Join the rota to keep fridges clean and tidy.</span></div></a><a class="bz-card" style="background:#3B9F9C" href="project.html?p=little-learners"><div><b>Little Learners →</b><span>Help children get into early learning.</span></div></a><a class="bz-card" style="background:#5B97D1" href="project.html?p=books-for-good"><div><b>Books for Good →</b><span>Join the team behind book sales and drop-offs.</span></div></a><a class="bz-card" style="background:#E48FE6" href="project.html?p=giving-garden"><div><b>Giving Garden →</b><span>Grow fresh produce with other volunteers.</span></div></a></div>
   </div>
 </section>
 
-<section>
-  <div class="wrap pad">
-    <div class="eyebrow">Where you can help</div>
-    <h2 class="display">Pick what suits you.</h2>
-    <div class="reqs" style="margin-top:28px"><a class="vcard" style="--c:#F5C33B" href="project.html?p=food-boxes"><b>Food Boxes</b><span>Support families with food boxes.</span></a><a class="vcard" style="--c:#C45CF0" href="project.html?p=welcome-baby"><b>Welcome Baby</b><span>Help families preparing for a new baby.</span></a><a class="vcard" style="--c:#F9A24B" href="/fridges"><b>Community Fridges</b><span>Join the rota to keep fridges clean and tidy.</span></a><a class="vcard" style="--c:#4FB3B0" href="project.html?p=little-learners"><b>Little Learners</b><span>Help children get into early learning.</span></a><a class="vcard" style="--c:#7FB3E6" href="project.html?p=books-for-good"><b>Books for Good</b><span>Join the team behind book sales and drop-offs.</span></a><a class="vcard" style="--c:#F7AEF8" href="project.html?p=giving-garden"><b>Giving Garden</b><span>Grow fresh produce with other volunteers.</span></a></div>
-  </div>
+<section class="bz">
+  <div class="bz-eyebrow">How it works</div>
+  <div class="bz-steps"><div class="bz-step"><i>1</i><div><b>Register on Connect</b><span>Create your volunteer account.</span></div></div><div class="bz-step"><i>2</i><div><b>Choose an event</b><span>Pick one from any project.</span></div></div><div class="bz-step"><i>3</i><div><b>Show up</b><span>Help out and meet friends.</span></div></div></div>
 </section>
 
-<section class="cta-band">
-  <div class="wrap pad">
-    <div class="cta-grid">
-      <div>
-        <h2 class="display" style="margin-bottom:14px">Ready to join?</h2>
-        <p>Registration is on Connect, our volunteer portal. Already registered? Sign in there to see events.</p>
-      </div>
-      <div class="ctas"><a class="btn orange" href="https://connect.feedafriend.org/volunteer.html" target="_blank">Register on Connect <span>→</span></a></div>
-    </div>
+<section class="bz" style="padding-bottom:clamp(40px,6vw,80px)">
+  <div class="bz-cta">
+    <div><b>Ready to join?</b><span>Registration is on Connect, our volunteer portal. Already registered? Sign in there to see events.</span></div>
+    <a class="bz-btn green" href="https://connect.feedafriend.org/volunteer.html" target="_blank">Register on Connect →</a>
   </div>
 </section>
+</main>
 
 <footer>
   <div class="foot">
